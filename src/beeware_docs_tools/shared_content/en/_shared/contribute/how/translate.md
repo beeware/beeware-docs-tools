@@ -104,8 +104,11 @@ If the English text contains a strong English idiom, don't feel beholden to main
 The following items should *not* be translated or updated:
 
 * **Commands**. For example, in "You should run \`briefcase create\`.", only "You should run" should be translated.
+
 * **Namespaces**, such as class, method, or attribute names.
+
 * **Link URLs**. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links. If the full URL is included in the string, as `[Link text](https://example.com/)`, the URL should be skipped for translation.
+
 * **Reference links containing class, method or attribute names**. These should be left as-is, including the backticks. Every part of the example link shown here would not be translated.
 
     ```markdown
@@ -119,7 +122,9 @@ The following items should *not* be translated or updated:
     ```
 
 * **Jinja directives**. This is any content wrapped inside two pairs of matching curly braces, or a matching pair of single curly braces with percent signs inside each end. Note: Including an example of the syntax here causes the Macros plugin to attempt to render it; see the [Macros documentation](https://mkdocs-macros-plugin.readthedocs.io/en/latest/pages/) for examples.
+
 * **Custom anchors**. They are found after headers or above some content, and are formatted as `{ #anchor }`.
+
 * **Admonition syntax**. In the following example, the word "admonition" should not be translated. This goes for all styles of admonitions, including notes, warnings, etc. See the next section for information on translating the rest of the content.
 
     ```markdown
@@ -131,11 +136,13 @@ The following items should *not* be translated or updated:
     ```
 
 * **Backticks**. They are meant to stay as backticks; they are used for formatting both inline code and code blocks.
+
 * **The syntax for including external content**. This is anything on the same line as `-8<-`, or on the lines between two `-8<-` on separate lines.
 
 The following items *should* be translated:
 
 * **Link text**. In link syntax, the text comes before the URL, and is enclosed in brackets, as in `[Link text](URL)`. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links.
+
 * **Reference link text**. For example, `Link text` would be translated in the following:
 
     ```markdown
