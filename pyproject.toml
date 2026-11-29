@@ -33,12 +33,12 @@ dependencies = [
     "mkdocs==1.6.1",
     "mkdocs-autorefs==1.4.5",
     "mkdocstrings-python==2.0.11",
-    "pymdown-extensions==13.1",
-    "pyspelling==2.13",
+    "pymdown-extensions==13.1.2",
+    "pyspelling==2.14",
     "python-Levenshtein==0.27.5",
-    "PyYAML==6.0.3",
+    "PyYAML==6.0.4",
     "polib==1.2.0",
-    "ruff==0.17.5",
+    "ruff==0.17.6",
     "setuptools_scm==10.3.4",
     "tomli-w==1.2.0",
     "translate-toolkit==3.20.6",
@@ -53,7 +53,7 @@ pre-commit = [
 ]
 
 tox-uv = [
-    "tox-uv == 1.37.7",
+    "tox-uv == 1.37.9",
 ]
 
 wlc = [

@@ -63,6 +63,7 @@ cover/
 # Translations
 *.mo
 *.pot
+.weblate
 
 # Django stuff:
 *.log
