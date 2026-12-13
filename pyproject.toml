@@ -41,7 +41,7 @@ dependencies = [
     "ruff==0.17.6",
     "setuptools_scm==10.3.4",
     "tomli-w==1.2.0",
-    "translate-toolkit==3.21.0",
+    "translate-toolkit==3.21.2",
     "zensical==0.1.0",  # Pre-1.0; pin exactly.
 ]
 
@@ -53,11 +53,11 @@ pre-commit = [
 ]
 
 tox-uv = [
-    "tox-uv == 1.37.10",
+    "tox-uv == 1.37.12",
 ]
 
 wlc = [
-    "wlc == 3.4.0",
+    "wlc == 3.4.1",
 ]
 
 dev = [
