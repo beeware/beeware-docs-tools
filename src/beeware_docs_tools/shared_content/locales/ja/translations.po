@@ -3,14 +3,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 22:11+0000\n"
+"POT-Creation-Date: 2026-12-15 05:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Translate Toolkit 3.20.4\n"
+"X-Generator: Translate Toolkit 3.21.2\n"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/first-time-contributors.md:1
 #, fuzzy
@@ -1833,52 +1833,52 @@ msgstr "以下の項目は翻訳または更新*しないでください*："
 msgid "**Commands**. For example, in \"You should run \\`briefcase create\\`.\", only \"You should run\" should be translated."
 msgstr "**コマンド**。例えば、「You should run \\`briefcase create\\`。」では、「You should run」のみを翻訳してください。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:104
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:108
 #, fuzzy
 msgid "**Namespaces**, such as class, method, or attribute names."
 msgstr "**名前空間**（クラス名、メソッド名、属性名など）。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:105
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:110
 #, fuzzy
 msgid "**Link URLs**. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links. If the full URL is included in the string, as `[Link text](https://example.com/)`, the URL should be skipped for translation."
 msgstr "**リンクURL**。標準的なMarkdown形式のリンクは、Weblateでは `[Link text]{1}` の形式で表示されます。ここで、`1` は、その文字列内の他のリンクとの位置関係を示します。もし文字列内に完全なURLが `[Link text](https://example.com/)` の形式で含まれている場合、そのURLは翻訳対象から除外されます。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 #, fuzzy
 msgid "**Reference links containing class, method or attribute names**. These should be left as-is, including the backticks. Every part of the example link shown here would not be translated."
 msgstr "**クラス名、メソッド名、属性名を含む参照リンク**。これらはバッククォートを含め、そのまま残す必要があります。ここに示された例リンクのどの部分も翻訳されません。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 #, fuzzy
 msgid "[`Class.attribute`][Class.attribute]"
 msgstr "[`Class.attribute`][Class.attribute]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
 #, fuzzy
 msgid "**The link content of a Reference link**. For example, `link-content` would be skipped in the following:"
 msgstr "**参照リンクのリンク内容**。例えば、以下では`link-content`がスキップされます："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 #, fuzzy
 msgid "[Link text][link-content]"
 msgstr "[リンクテキスト][リンク先の内容]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:124
 #, fuzzy
 msgid "**Jinja directives**. This is any content wrapped inside two pairs of matching curly braces, or a matching pair of single curly braces with percent signs inside each end. Note: Including an example of the syntax here causes the Macros plugin to attempt to render it; see the [Macros documentation]{1} for examples."
 msgstr "**Jinjaディレクティブ**。これは、2組の対応する中括弧で囲まれた内容、または両端にパーセント記号が付いた対応する単一の中括弧で囲まれた内容です。注：ここに構文の例を含めると、Macrosプラグインがそれをレンダリングしようとします。例については[Macrosドキュメント]{1}を参照してください。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:119
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:126
 #, fuzzy
 msgid "**Custom anchors**. They are found after headers or above some content, and are formatted as `{ #anchor }`."
 msgstr "**カスタムアンカー**。ヘッダーの後ろや一部のコンテンツの上部に配置され、`{ #anchor }`でフォーマットされます。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 #, fuzzy
 msgid "**Admonition syntax**. In the following example, the word \"admonition\" should not be translated. This goes for all styles of admonitions, including notes, warnings, etc. See the next section for information on translating the rest of the content."
 msgstr "**警告の構文**。以下の例において、「警告」という単語は翻訳しないでください。これは注記や警告など、あらゆる形式の警告に適用されます。その他のコンテンツの翻訳方法については、次のセクションを参照してください。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 #, fuzzy
 msgid ""
 "/// admonition | Page Title\n"
@@ -1893,52 +1893,52 @@ msgstr ""
 "\n"
 "///"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:130
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:138
 #, fuzzy
 msgid "**Backticks**. They are meant to stay as backticks; they are used for formatting both inline code and code blocks."
 msgstr "**バッククォート**。これらはバッククォートとして残す必要があります。インラインコードとコードブロックの両方の書式設定に使用されます。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:131
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:140
 #, fuzzy
 msgid "**The syntax for including external content**. This is anything on the same line as `-8<-`, or on the lines between two `-8<-` on separate lines."
 msgstr "**外部コンテンツを含める構文**。これは、`-8<-`と同じ行にあるもの、または別々の行にある2つの`-8<-`の間の行にあるもののいずれかです。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:133
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
 #, fuzzy
 msgid "The following items *should* be translated:"
 msgstr "以下の項目は翻訳されるべきです："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:135
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
 #, fuzzy
 msgid "**Link text**. In link syntax, the text comes before the URL, and is enclosed in brackets, as in `[Link text](URL)`. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links."
 msgstr "**リンクテキスト**。リンク構文では、テキストはURLの前に配置され、`[Link text](URL)`で囲まれます。標準的なMarkdownリンクはWeblate上で`[Link text]{1}`として表示されるべきであり、`1`は文字列内のリンクの位置（他のリンクとの相対位置）を示します。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 #, fuzzy
 msgid "**Reference link text**. For example, `Link text` would be translated in the following:"
 msgstr "**参照リンクテキスト**。例えば、`Link text` は以下のように翻訳されます："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:152
 #, fuzzy
 msgid "**Admonition titles and content**. In the previous admonition example, \"Page Title\" and \"Content.\" should be translated."
 msgstr "**警告のタイトルと内容**。前の警告の例では、「ページタイトル」と「内容」を翻訳する必要があります。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:154
 #, fuzzy
 msgid "Weblate"
 msgstr "Weblate"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:156
 #, fuzzy
 msgid "We use [Weblate]{1} for our content translation. When we add a new translation, we use [DeepL]{2} for machine translation to produce a first pass at translations. That means, typically, the content you'll be translating is already machine translated. The expectation is that you, as a translator, will review, edit, and improve the existing machine translation."
 msgstr "コンテンツ翻訳には[Weblate]{1}を利用しています。新規翻訳を追加する際は、機械翻訳ツール[DeepL]{2}を用いて一次翻訳を生成します。つまり、通常翻訳対象となるコンテンツは既に機械翻訳済みです。翻訳者である皆様には、既存の機械翻訳をレビュー・編集・改善していただくことが求められます。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:148
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:158
 #, fuzzy
 msgid "Weblate processes everything on a string-by-string basis. It batches changes, and every couple of hours, it will submit a bulk commit with all the strings that have changed in that interval. So, it may take a couple of hours for your changes to show up on the website, but you can expect the update to appear within four hours."
 msgstr "Weblateは文字列単位で処理を行います。変更をバッチ処理し、数時間ごとにその間隔で変更された全文字列をまとめてコミットします。そのため、変更がウェブサイトに反映されるまで数時間かかる場合がありますが、更新は4時間以内に表示される見込みです。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:150
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:160
 #, fuzzy
 msgid "If after that time, your changes still haven't appeared, the likely cause is a markup error, resulting in a failure in the docs build for that language. Any markup problem in any string will block the entire translation from being public. You can keep an eye on the build page for your language to see whether it has successfully built. The link is formatted similarly to this link to the French build page {% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %}; change the language code to your language to view the appropriate build page. This will show the state of the most recent build of the site. If the build fails, look at the build log, and see if you can identify the source of the problem."
 msgstr "その後も変更が反映されない場合、原因はマークアップエラーである可能性が高く、その言語のドキュメントビルドが失敗しています。どの文字列のマークアップ問題でも、翻訳全体が公開されるのを妨げます。該当言語のビルドページを監視し、ビルドが正常に完了したかどうかを確認できます。 該当リンクは以下のような形式です：{% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %};このリンクを、ご自身の言語コードに置き換えてください。これにより該当言語のビルドページが表示され、サイトの最新ビルド状態を確認できます。ビルドが失敗した場合は、ビルドログを確認し問題の原因を特定してください。 言語コードを自分の言語に置き換えると、該当するビルドページが表示されます。ここにはサイトの最新ビルド状況が示されます。ビルドが失敗した場合は、ビルドログを確認し、問題の原因を特定できるか検討してください。"

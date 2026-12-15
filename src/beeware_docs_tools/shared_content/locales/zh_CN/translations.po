@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 22:11+0000\n"
+"POT-Creation-Date: 2026-12-15 05:39+0000\n"
 "PO-Revision-Date: 2026-07-15 07:01+0000\n"
 "Last-Translator: reducedradius <137701630+flytothehighest@users.noreply.github.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/beeware/docs-tools-shared-content/zh_Hans/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Translate Toolkit 3.20.4\n"
+"X-Generator: Translate Toolkit 3.21.2\n"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/first-time-contributors.md:1
 msgid "There may be a little voice inside your head that is telling you that you're not ready; that you need to do one more tutorial; that you aren't ready to be an open source contributor. After all, you're just a beginner. What could you possibly offer a project like BeeWare?"
@@ -1695,52 +1695,52 @@ msgstr "以下项目*不应*进行翻译或更新："
 msgid "**Commands**. For example, in \"You should run \\`briefcase create\\`.\", only \"You should run\" should be translated."
 msgstr "**命令**。例如，在 \"You should run \\`briefcase create\\`.\" 中，只需翻译 \"You should run\"。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:104
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:108
 #, fuzzy
 msgid "**Namespaces**, such as class, method, or attribute names."
 msgstr "**命名空间**，例如类名、方法名或属性名。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:105
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:110
 #, fuzzy
 msgid "**Link URLs**. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links. If the full URL is included in the string, as `[Link text](https://example.com/)`, the URL should be skipped for translation."
 msgstr "**链接 URL**。标准 Markdown 链接在 Weblate 中应显示为 `[Link text]{1}`，其中 `1` 表示该链接在字符串中相对于其他可能链接的位置。如果字符串中包含完整的 URL（如 `[Link text](https://example.com/)`），则应跳过该 URL 不进行翻译。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 #, fuzzy
 msgid "**Reference links containing class, method or attribute names**. These should be left as-is, including the backticks. Every part of the example link shown here would not be translated."
 msgstr "** 包含类名、方法名或属性名的引用链接**。这些链接应保持原样，包括反标。此处所示示例链接的每一部分都不会被翻译。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 #, fuzzy
 msgid "[`Class.attribute`][Class.attribute]"
 msgstr "[`Class.attribute`][类.属性]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
 #, fuzzy
 msgid "**The link content of a Reference link**. For example, `link-content` would be skipped in the following:"
 msgstr "**引用链接的链接内容**。例如，在以下内容中，`link-content` 将被跳过："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 #, fuzzy
 msgid "[Link text][link-content]"
 msgstr "[链接文本][链接内容]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:124
 #, fuzzy
 msgid "**Jinja directives**. This is any content wrapped inside two pairs of matching curly braces, or a matching pair of single curly braces with percent signs inside each end. Note: Including an example of the syntax here causes the Macros plugin to attempt to render it; see the [Macros documentation]{1} for examples."
 msgstr "**忍者指令**。这是指包在两对匹配的大括号内的任何内容，或一对匹配的单个大括号内的任何内容，两端均带有百分号。注：在此处包含语法示例会导致 Macros 插件尝试呈现该语法；有关示例，请参阅 [Macros 文档]{1}。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:119
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:126
 #, fuzzy
 msgid "**Custom anchors**. They are found after headers or above some content, and are formatted as `{ #anchor }`."
 msgstr "**自定义锚点**。它们位于标题之后或某些内容之上，格式为 `{ #anchor }`。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 #, fuzzy
 msgid "**Admonition syntax**. In the following example, the word \"admonition\" should not be translated. This goes for all styles of admonitions, including notes, warnings, etc. See the next section for information on translating the rest of the content."
 msgstr "**训诫语法**。在下面的例子中，\"训诫 \"一词不应翻译。这适用于所有类型的训诫，包括注释、警告等。有关翻译其余内容的信息，请参阅下一节。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 #, fuzzy
 msgid ""
 "/// admonition | Page Title\n"
@@ -1755,52 +1755,52 @@ msgstr ""
 "\n"
 "///"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:130
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:138
 #, fuzzy
 msgid "**Backticks**. They are meant to stay as backticks; they are used for formatting both inline code and code blocks."
 msgstr "**反标**。它们应保持为反标；用于格式化内联代码和代码块。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:131
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:140
 #, fuzzy
 msgid "**The syntax for including external content**. This is anything on the same line as `-8<-`, or on the lines between two `-8<-` on separate lines."
 msgstr "**包含外部内容的语法**。这是指与 `-8<-` 在同一行的任何内容，或在两个独立行的 `-8<-` 之间的任何内容。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:133
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
 #, fuzzy
 msgid "The following items *should* be translated:"
 msgstr "以下项目*应*进行翻译："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:135
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
 #, fuzzy
 msgid "**Link text**. In link syntax, the text comes before the URL, and is enclosed in brackets, as in `[Link text](URL)`. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links."
 msgstr "**链接文本**。在链接语法中，文本位于URL之前，并用括号括起来，如`[链接文本](URL)`。标准的Markdown链接在Weblate中应显示为`[链接文本]{1}`，其中`1`是链接在字符串中的位置，与其他可能的链接相对应。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 #, fuzzy
 msgid "**Reference link text**. For example, `Link text` would be translated in the following:"
 msgstr "**参考链接文本**。例如，`Link text`将在以下内容中被翻译："
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:152
 #, fuzzy
 msgid "**Admonition titles and content**. In the previous admonition example, \"Page Title\" and \"Content.\" should be translated."
 msgstr "**告诫标题和内容**。在前面的训诫示例中，应翻译 \"页面标题 \"和 \"内容\"。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:154
 #, fuzzy
 msgid "Weblate"
 msgstr "网络版"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:156
 #, fuzzy
 msgid "We use [Weblate]{1} for our content translation. When we add a new translation, we use [DeepL]{2} for machine translation to produce a first pass at translations. That means, typically, the content you'll be translating is already machine translated. The expectation is that you, as a translator, will review, edit, and improve the existing machine translation."
 msgstr "我们使用 [Weblate]{1} 进行内容翻译。当我们添加新的翻译时，我们会使用 [DeepL]{2} 进行机器翻译，以生成第一遍翻译。这意味着，通常情况下，您要翻译的内容已经过机器翻译。我们希望您作为译员能够审阅、编辑和改进现有的机器翻译。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:148
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:158
 #, fuzzy
 msgid "Weblate processes everything on a string-by-string basis. It batches changes, and every couple of hours, it will submit a bulk commit with all the strings that have changed in that interval. So, it may take a couple of hours for your changes to show up on the website, but you can expect the update to appear within four hours."
 msgstr "Weblate 以字符串为单位处理所有内容。它对更改进行批量处理，每隔几个小时就会提交一次批量提交，其中包括在该时间段内更改过的所有字符串。因此，您的更改可能需要几个小时才能显示在网站上，但您可以期待更新在四个小时内出现。"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:150
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:160
 #, fuzzy
 msgid "If after that time, your changes still haven't appeared, the likely cause is a markup error, resulting in a failure in the docs build for that language. Any markup problem in any string will block the entire translation from being public. You can keep an eye on the build page for your language to see whether it has successfully built. The link is formatted similarly to this link to the French build page {% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %}; change the language code to your language to view the appropriate build page. This will show the state of the most recent build of the site. If the build fails, look at the build log, and see if you can identify the source of the problem."
 msgstr "若在此之后您的修改仍未显示，很可能是标记错误导致该语言的文档构建失败。任何字符串中的标记问题都会阻碍整个翻译版本的发布。您可随时查看您语言的构建页面，确认是否构建成功。 链接格式与法语构建页面类似：{% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %}; 将语言代码替换为您对应的语言代码即可查看该语言的构建页面。该页面将显示网站最近一次构建的状态。若构建失败，请查阅构建日志以定位问题根源。"

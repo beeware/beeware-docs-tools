@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 22:11+0000\n"
+"POT-Creation-Date: 2026-12-15 05:39+0000\n"
 "PO-Revision-Date: 2026-11-13 09:51+0000\n"
 "Last-Translator: fserrador <fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/beeware/docs-tools-shared-content/es/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Translate Toolkit 3.20.4\n"
+"X-Generator: Translate Toolkit 3.21.2\n"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/first-time-contributors.md:1
 msgid "There may be a little voice inside your head that is telling you that you're not ready; that you need to do one more tutorial; that you aren't ready to be an open source contributor. After all, you're just a beginner. What could you possibly offer a project like BeeWare?"
@@ -1547,43 +1547,43 @@ msgstr "Los siguientes elementos *no* serían traducidos ni actualizados:"
 msgid "**Commands**. For example, in \"You should run \\`briefcase create\\`.\", only \"You should run\" should be translated."
 msgstr "**Comandos**. Por ejemplo, en \"You should run \\`briefcase create\\`.\", sólo \"You should run\" sería traducido."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:104
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:108
 msgid "**Namespaces**, such as class, method, or attribute names."
 msgstr "**Espacios de nombres**, como nombres de clase, método o atributo."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:105
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:110
 msgid "**Link URLs**. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links. If the full URL is included in the string, as `[Link text](https://example.com/)`, the URL should be skipped for translation."
 msgstr "**URL de enlaces**. Los enlaces estándar de Markdown deben aparecer en Weblate como `[Texto enlace{1}`, donde `1` es la posición del enlace en la cadena con respecto a otros posibles enlaces. Si la URL completa se incluye en la cadena, como `[Texto enlace](https://example.com/)`, dicha URL debe omitirse en la traducción."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 msgid "**Reference links containing class, method or attribute names**. These should be left as-is, including the backticks. Every part of the example link shown here would not be translated."
 msgstr "**Enlaces de referencia que contengan nombres de clase, método o atributo**. Deben dejarse como están, incluidos los puntos suspensivos. Todas las partes del enlace de ejemplo que se muestra aquí no sería traducido."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:106
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
 msgid "[`Class.attribute`][Class.attribute]"
 msgstr "[`Class.attribute`][Class.attribute]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
 msgid "**The link content of a Reference link**. For example, `link-content` would be skipped in the following:"
 msgstr "**El contenido del enlace de un enlace de Referencia**. Por ejemplo, `link-content` se omitiría en lo siguiente:"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:112 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 msgid "[Link text][link-content]"
 msgstr "[Link text][link-content]"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:118
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:124
 msgid "**Jinja directives**. This is any content wrapped inside two pairs of matching curly braces, or a matching pair of single curly braces with percent signs inside each end. Note: Including an example of the syntax here causes the Macros plugin to attempt to render it; see the [Macros documentation]{1} for examples."
 msgstr "**Directivas Jinja**. Se trata de cualquier contenido envuelto dentro de dos pares de llaves coincidentes, o un par de llaves coincidentes con signos de porcentaje en cada extremo. Nota: Incluir un ejemplo de la sintaxis aquí hace que el plugin Macros intente representarla; consulte la [documentación de Macros]{1} para ejemplos."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:119
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:126
 msgid "**Custom anchors**. They are found after headers or above some content, and are formatted as `{ #anchor }`."
 msgstr "**Anclas personalizadas**. Se encuentran tras cabeceras o encima de algún contenido, y se dan formato como `{ #anchor }`."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 msgid "**Admonition syntax**. In the following example, the word \"admonition\" should not be translated. This goes for all styles of admonitions, including notes, warnings, etc. See the next section for information on translating the rest of the content."
 msgstr "**Sintaxis de admonición**. En el ejemplo de a continuación, la palabra «admonición» no debe traducirse. Esto es válido para todos los estilos de amonestación, incluyendo notas, advertencias, etc. Consulte la siguiente sección para obtener información sobre la traducción del resto del contenido."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:120
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:128
 msgid ""
 "/// admonition | Page Title\n"
 "\n"
@@ -1597,43 +1597,43 @@ msgstr ""
 "\n"
 "///"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:130
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:138
 msgid "**Backticks**. They are meant to stay as backticks; they are used for formatting both inline code and code blocks."
 msgstr "**Tildes**. Están pensadas para permanecer como tildes graves; se utilizan para dar formato tanto al código en línea como a los bloques de código."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:131
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:140
 msgid "**The syntax for including external content**. This is anything on the same line as `-8<-`, or on the lines between two `-8<-` on separate lines."
 msgstr "**La sintaxis para incluir contenido externo**. Esto es cualquier cosa en la misma línea que `-8<-`, o en las líneas entre dos `-8<-` en líneas separadas."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:133
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
 msgid "The following items *should* be translated:"
 msgstr "Los siguientes elementos *serían* traducidos:"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:135
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
 msgid "**Link text**. In link syntax, the text comes before the URL, and is enclosed in brackets, as in `[Link text](URL)`. Standard Markdown links should appear in Weblate as `[Link text]{1}`, where `1` is the position of the link in the string with reference to other possible links."
 msgstr "**Texto del enlace**. En la sintaxis de los enlaces, el texto va antes de la URL, y están encerrados entre corchetes, como en `[Texto del enlace](URL)`. Los enlaces Markdown estándar aparecerían en Weblate como `[Texto del enlace]{1}`, donde `1` es la posición del enlace en la cadena con referencia a otros posibles enlaces."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:136
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
 msgid "**Reference link text**. For example, `Link text` would be translated in the following:"
 msgstr "**Texto del enlace de referencia**. Por ejemplo, `Link text` sería traducida de la siguiente manera:"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:142
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:152
 msgid "**Admonition titles and content**. In the previous admonition example, \"Page Title\" and \"Content.\" should be translated."
 msgstr "**Títulos y contenido de la admonición**. En el ejemplo anterior de admonición, \"Título de la página\" y \"Contenido\" serían traducidas."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:144
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:154
 msgid "Weblate"
 msgstr "Weblate"
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:146
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:156
 msgid "We use [Weblate]{1} for our content translation. When we add a new translation, we use [DeepL]{2} for machine translation to produce a first pass at translations. That means, typically, the content you'll be translating is already machine translated. The expectation is that you, as a translator, will review, edit, and improve the existing machine translation."
 msgstr "Utilizamos [Weblate]{1} para la traducción de nuestros contenidos. Cuando añadimos una traducción nueva, utilizamos [DeepL]{2} para que la traducción automática produzca una primera pasada de las traducciones. Esto significa que, normalmente, el contenido que estás traduciendo ya está traducido automáticamente. La expectativa es que tú, como traductor, revises, edites y mejores la traducción automática existente."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:148
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:158
 msgid "Weblate processes everything on a string-by-string basis. It batches changes, and every couple of hours, it will submit a bulk commit with all the strings that have changed in that interval. So, it may take a couple of hours for your changes to show up on the website, but you can expect the update to appear within four hours."
 msgstr "Weblate procesa todo cadena por cadena. Agrupa los cambios y, cada dos horas, envía una confirmación masiva con todas las cadenas que han cambiado en ese intervalo. Por lo tanto, los cambios pueden tardar un par de horas en aparecer en el sitio web, pero puede esperar que la actualización aparezca en cuatro horas."
 
-#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:150
+#: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/translate.md:160
 msgid "If after that time, your changes still haven't appeared, the likely cause is a markup error, resulting in a failure in the docs build for that language. Any markup problem in any string will block the entire translation from being public. You can keep an eye on the build page for your language to see whether it has successfully built. The link is formatted similarly to this link to the French build page {% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %}; change the language code to your language to view the appropriate build page. This will show the state of the most recent build of the site. If the build fails, look at the build log, and see if you can identify the source of the problem."
 msgstr "Si después de ese tiempo, tus cambios aún no aparecen, la causa probable es un error de marcado, lo que provoca un fallo en la construcción de la documentación para ese idioma. Cualquier problema de marcado en cualquier cadena bloqueará la publicación de toda la traducción. Puedes estar atento a la página de compilación de tu idioma para ver si se ha compilado correctamente. El enlace tiene un formato similar a este enlace a la página de creación en francés {% if config.extra.website %}[https://app.readthedocs.org/projects/beewareorg/]{1}{% else %}[https://app.readthedocs.org/projects/{{ project_name }}/](https://app.readthedocs.org/projects/{{ project_name }}/){% endif %}; cambia el código de idioma por el de tu idioma para ver la página de creación correspondiente. Esto mostrará el estado de la construcción más reciente del sitio. Si la construcción falla, consulta el registro de compilación y comprueba si puedes identificar el origen del problema."
 
