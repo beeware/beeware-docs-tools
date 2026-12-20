@@ -3,16 +3,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 05:39+0000\n"
-"PO-Revision-Date: 2026-04-07 07:23+0000\n"
-"Last-Translator: Russell Keith-Magee <russell@keith-magee.com>\n"
+"POT-Creation-Date: 2026-12-20 23:10+0000\n"
+"PO-Revision-Date: 2026-12-16 21:51+0000\n"
+"Last-Translator: Jan Thomas Linsmayer <lingvarta@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/beeware/docs-tools-shared-content/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Translate Toolkit 3.21.2\n"
+"X-Generator: Translate Toolkit 3.21.3\n"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/first-time-contributors.md:1
 #, fuzzy
@@ -181,7 +181,6 @@ msgid "To start the live server:"
 msgstr "So starten Sie den Live-Server:"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/how/build-docs.md:30 src/beeware_docs_tools/shared_content/en/_shared/contribute/how/build-docs.md:40
-#, fuzzy
 msgid "(venv) $ tox -e docs-live"
 msgstr "(venv) $ tox -e docs-live"
 
@@ -2387,19 +2386,16 @@ msgid "{% if not config.extra.website %}"
 msgstr "{% if not config.extra.website %}"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/index.md:5
-#, fuzzy
 msgid "Can I contribute?"
-msgstr "Kann ich einen Beitrag leisten?"
+msgstr "Kann ich etwas beitragen?"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/index.md:7
-#, fuzzy
 msgid "Yes! We have opportunities for folks at every experience level to contribute. Whether this is your first time contributing to open source, or you've been doing it for years, we have something that will work for you."
-msgstr "Ja! Wir haben für alle Erfahrungsstufen die Möglichkeit, einen Beitrag zu leisten. Egal, ob Sie zum ersten Mal einen Beitrag zu Open Source leisten oder schon seit Jahren dabei sind, wir haben etwas, das für Sie geeignet ist."
+msgstr "Ja! Wir bieten Menschen aller Erfahrungsstufen die Möglichkeit, sich einzubringen. Egal, ob du zum ersten Mal an einem Open-Source-Projekt mitarbeitest oder schon seit Jahren dabei bist – wir haben das Richtige für dich."
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/index.md:9
-#, fuzzy
 msgid "Is this your first time contributing to an open source project? We're here to help! We have [advice for first-time contributors]{1} to help with getting past any initial fears and concerns."
-msgstr "Ist dies Ihr erster Beitrag zu einem Open-Source-Projekt? Wir helfen Ihnen gerne weiter! Wir haben [Tipps für Erstbeitragende]{1}, die Ihnen helfen, anfängliche Ängste und Bedenken zu überwinden."
+msgstr "Ist das dein erster Beitrag zu einem Open-Source-Projekt? Wir helfen dir gerne weiter! Wir haben [Tipps für Erstbeitragende]{1}, die dir helfen sollen, anfängliche Ängste und Bedenken zu überwinden."
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/index.md:13
 #, fuzzy
@@ -2771,9 +2767,8 @@ msgid "If you feel your reviewer is straying from these expectations, and you fe
 msgstr "Wenn Sie das Gefühl haben, dass Ihr Prüfer von diesen Erwartungen abweicht, und Sie sich wohl dabei fühlen, das Problem selbst in der Pull-Anfrage anzusprechen, können Sie dies tun. Wenn Sie sich dabei nicht wohl fühlen, wenden Sie sich bitte an das [BeeWare Code of Conduct Response Team]{1}. Wir werden Ihren Bericht prüfen und uns mit Ihrem Prüfer in Verbindung setzen. Das Follow-up wird die gemeldete Aktion widerspiegeln; ein kleinerer Verstoß kann zu einer Diskussion führen, während ein größerer Verstoß zu etwas Ernsterem führen kann."
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/next/pr-review.md:30
-#, fuzzy
 msgid "Providing a review"
-msgstr "Eine Bewertung abgeben"
+msgstr "Ein Review anfertigen"
 
 #: src/beeware_docs_tools/shared_content/en/_shared/contribute/next/pr-review.md:32
 #, fuzzy
